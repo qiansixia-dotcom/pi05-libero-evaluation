@@ -1,0 +1,227 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /root/autodl-tmp/pi05-demo/openpi/examples/libero/.venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /root/autodl-tmp/pi05-demo/openpi/examples/libero/.venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py
+INFO:OpenGL.acceleratesupport:No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+INFO:root:Task: pick up the black bowl next to the plate and place it on the plate; artifacts: /root/autodl-tmp/pi05-demo/benchmark-20261121T122455Z/main_libero_spatial/task_08/20261121T122853.801998Z
+INFO:root:Waiting for server at ws://127.0.0.1:8000...
+/root/autodl-tmp/pi05-demo/openpi/examples/libero/.venv/lib/python3.8/site-packages/numba/np/arraymath.py:3845: DeprecationWarning: `np.MachAr` is deprecated (NumPy 1.22).
+  @overload(np.MachAr)
+INFO:root:Episode 0: success=True steps=101 error=None
+INFO:root:Episode 1: success=False steps=220 error=None
+INFO:root:Episode 2: success=True steps=96 error=None
+INFO:root:Episode 3: success=True steps=102 error=None
+INFO:root:Episode 4: success=True steps=101 error=None
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /root/autodl-tmp/pi05-demo/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/autodl-tmp/pi05-demo/openpi/third_party/libero/libero/datasets does not exist!
+{
+  "task": "pick up the black bowl next to the plate and place it on the plate",
+  "suite": "libero_spatial",
+  "task_id": 8,
+  "seed": 7,
+  "replan_steps": 5,
+  "max_steps": 220,
+  "requested_episodes": 5,
+  "checkpoint": "gs://openpi-assets/checkpoints/pi05_libero",
+  "openpi_commit": "215abfb217dbac7d5f1273282331b9b1866c0479",
+  "mode": "pi05_policy",
+  "episodes": [
+    {
+      "episode": 0,
+      "initial_state_index": 0,
+      "success": true,
+      "steps": 101,
+      "wall_seconds": 3.6965649854391813,
+      "inference_calls": 21,
+      "inference_seconds": [
+        0.05916822329163551,
+        0.060014769434928894,
+        0.059486761689186096,
+        0.05736743099987507,
+        0.057347116991877556,
+        0.057930713519454,
+        0.057163385674357414,
+        0.05747377686202526,
+        0.057469042018055916,
+        0.059028780087828636,
+        0.05796975642442703,
+        0.057421036064624786,
+        0.05737103708088398,
+        0.05857532657682896,
+        0.0574121568351984,
+        0.058123935014009476,
+        0.05803124979138374,
+        0.05848975107073784,
+        0.05827285163104534,
+        0.05703113600611687,
+        0.05754963494837284
+      ],
+      "video": "episode_000.mp4",
+      "actions": "episode_000_actions.jsonl",
+      "error": null
+    },
+    {
+      "episode": 1,
+      "initial_state_index": 1,
+      "success": false,
+      "steps": 220,
+      "wall_seconds": 7.709108505398035,
+      "inference_calls": 44,
+      "inference_seconds": [
+        0.058319373056292534,
+        0.056093212217092514,
+        0.05658909119665623,
+        0.056279875338077545,
+        0.05572180636227131,
+        0.05612890236079693,
+        0.05553664267063141,
+        0.055795200169086456,
+        0.05574921704828739,
+        0.05742458626627922,
+        0.056182192638516426,
+        0.056309644132852554,
+        0.05616516061127186,
+        0.05677838437259197,
+        0.05682005174458027,
+        0.0562801007181406,
+        0.05602606385946274,
+        0.05697915516793728,
+        0.0566711388528347,
+        0.05560687556862831,
+        0.057602426037192345,
+        0.05571782402694225,
+        0.05561965890228748,
+        0.055969271808862686,
+        0.0553482361137867,
+        0.055406127125024796,
+        0.05523667298257351,
+        0.05570707097649574,
+        0.056212062016129494,
+        0.05514889396727085,
+        0.056023115292191505,
+        0.05675670504570007,
+        0.05771589279174805,
+        0.056415194645524025,
+        0.05645074509084225,
+        0.05520049296319485,
+        0.055893076583743095,
+        0.05642923340201378,
+        0.055313412100076675,
+        0.05579099431633949,
+        0.0562355387955904,
+        0.056067271158099174,
+        0.055764855816960335,
+        0.056523239240050316
+      ],
+      "video": "episode_001.mp4",
+      "actions": "episode_001_actions.jsonl",
+      "error": null
+    },
+    {
+      "episode": 2,
+      "initial_state_index": 2,
+      "success": true,
+      "steps": 96,
+      "wall_seconds": 3.4959456361830235,
+      "inference_calls": 20,
+      "inference_seconds": [
+        0.0568462535738945,
+        0.05727004446089268,
+        0.0570160336792469,
+        0.05735894851386547,
+        0.057526521384716034,
+        0.05841564014554024,
+        0.05837045609951019,
+        0.05675568804144859,
+        0.057068727910518646,
+        0.05851328559219837,
+        0.058139463886618614,
+        0.056545184925198555,
+        0.05762983486056328,
+        0.056352194398641586,
+        0.05686513893306255,
+        0.05677158012986183,
+        0.05732967518270016,
+        0.05786632373929024,
+        0.056658996269106865,
+        0.058266324922442436
+      ],
+      "video": "episode_002.mp4",
+      "actions": "episode_002_actions.jsonl",
+      "error": null
+    },
+    {
+      "episode": 3,
+      "initial_state_index": 3,
+      "success": true,
+      "steps": 102,
+      "wall_seconds": 3.6740017123520374,
+      "inference_calls": 21,
+      "inference_seconds": [
+        0.060173992067575455,
+        0.05665805749595165,
+        0.0590233001857996,
+        0.05743951164186001,
+        0.05756159499287605,
+        0.0564949419349432,
+        0.05672779865562916,
+        0.05659031309187412,
+        0.0565633587539196,
+        0.05785696394741535,
+        0.05875050090253353,
+        0.05759518966078758,
+        0.05808550864458084,
+        0.05883447267115116,
+        0.05795794911682606,
+        0.05740887671709061,
+        0.05733845569193363,
+        0.05814758501946926,
+        0.06037076376378536,
+        0.057341193780303,
+        0.05724005587399006
+      ],
+      "video": "episode_003.mp4",
+      "actions": "episode_003_actions.jsonl",
+      "error": null
+    },
+    {
+      "episode": 4,
+      "initial_state_index": 4,
+      "success": true,
+      "steps": 101,
+      "wall_seconds": 3.5666412580758333,
+      "inference_calls": 21,
+      "inference_seconds": [
+        0.059323372319340706,
+        0.05676364712417126,
+        0.058825887739658356,
+        0.05925195664167404,
+        0.06136220507323742,
+        0.058115219697356224,
+        0.057330140843987465,
+        0.06230458803474903,
+        0.0572176668792963,
+        0.057209573686122894,
+        0.058759694918990135,
+        0.05763334408402443,
+        0.05843527242541313,
+        0.05668577551841736,
+        0.059707798063755035,
+        0.05734756402671337,
+        0.05749048478901386,
+        0.06108127161860466,
+        0.05737406574189663,
+        0.05767243914306164,
+        0.06077614612877369
+      ],
+      "video": "episode_004.mp4",
+      "actions": "episode_004_actions.jsonl",
+      "error": null
+    }
+  ],
+  "status": "completed",
+  "success_rate": 0.8
+}
